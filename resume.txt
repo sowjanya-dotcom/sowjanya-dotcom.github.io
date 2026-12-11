@@ -1,0 +1,55 @@
+SOWJANYA K B
+Computer Science Engineering | Artificial Intelligence & Machine Learning
+Mysuru, Karnataka, India
+Email: sowjanyakb96@gmail.com | Phone: +91-8747997626
+LinkedIn: https://www.linkedin.com/in/sowjanya-k-b-96b747364
+
+PROFILE
+Computer Science Engineering student specializing in Artificial Intelligence and
+Machine Learning, interested in data analytics, machine learning, and application
+development. Enjoys transforming raw data into meaningful insights and building
+practical technology solutions.
+
+EDUCATION
+Rajeev Institute of Technology, Hassan, Karnataka
+Computer Science Engineering (AI & ML) | 2022–2026 | CGPA: 8.00
+
+Ramakrishna Vidyakendra, Mysuru, Karnataka
+PCMB | 2020–2022 | 61.01%
+
+D. Thammaiah Memorial Navodaya School, Bettadapura, Karnataka
+SSLC | 2020 | 77.12%
+
+INTERNSHIP
+Android App Development Intern – Gen AI | MindMatrix, Bangalore, Karnataka
+27 September 2025 – 19 January 2026
+- Learned Android application development using Kotlin and Jetpack.
+- Developed an Employee Performance Tracker app from a Figma design.
+- Created Karnataka Tourism Guide, an AI chatbot using Google AI Studio.
+- Used generative AI tools to accelerate application development and UI creation.
+
+PROJECTS
+Skin Cancer Detection | Machine Learning / AI
+Developed a machine learning project analyzing skin lesion images to identify
+potential cancerous conditions using image processing and classification techniques.
+
+Employee Performance Tracker | Android App Development
+Designed from a Figma interface to monitor employee tasks, productivity, and progress.
+
+Customer Shopping Trends Dashboard | Data Analytics / Power BI
+Analyzed customer purchasing patterns, sales performance, and revenue trends.
+Used Python Pandas for data cleaning and exploratory data analysis.
+
+TECHNICAL SKILLS
+Programming & data: Python, SQL, Pandas, statistics, data cleaning, EDA,
+data visualization, data interpretation.
+Analytics & reporting: Microsoft Excel, Power BI, dashboard creation.
+Android: Android Studio, Kotlin, Jetpack Compose, MVVM Architecture, Firebase.
+Tools: GitHub, Visual Studio Code, Google AI Studio.
+
+CERTIFICATIONS
+Test Engineer — Infosys Foundation.
+Android App Development Using Generative AI — MindMatrix.
+
+LANGUAGES
+English, Kannada.
